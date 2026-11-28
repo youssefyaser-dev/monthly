@@ -1,0 +1,1 @@
+{ "name": "monthly", "version": "1.0.0", "description": "Calendar and date math: month grids, ISO weeks, computed holidays (Easter and nth weekday rules), ranges and business days.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8824" }, "license": "MIT" }

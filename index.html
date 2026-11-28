@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Monthly · calendar and date math</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="aurora" aria-hidden="true"></div>
+<main class="shell">
+<header><div class="brand"><span class="logo"></span><div><h1>Monthly</h1><p>Calendar, holidays and date math</p></div></div>
+<div class="seg" id="ws"><button data-w="1" class="on">Mon</button><button data-w="0">Sun</button></div>
+<button id="theme" aria-label="Toggle theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button></header>
+<section class="layout">
+<div class="card cal"><div class="nav"><h2 id="title">November 2026</h2><div><button id="today" class="chip">Today</button><button id="prev" class="ghost" aria-label="Previous month"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button id="next" class="ghost" aria-label="Next month"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
+<div id="grid" class="grid"></div></div>
+<aside class="side">
+<div class="card range" id="range"><h3>Range</h3><p class="muted">Pick two days to count them.</p></div>
+<div class="card"><h3>Holidays <span id="hy"></span></h3><ul id="hl" class="list"></ul></div>
+<div class="card"><h3>This month</h3><ul id="ev" class="list"></ul></div>
+</aside></section></main>
+<script type="module" src="app.js"></script></body></html>
